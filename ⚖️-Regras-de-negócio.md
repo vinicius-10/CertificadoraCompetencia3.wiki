@@ -1,10 +1,5 @@
 Este documento lista todas as funcionalidades que o sistema deve possuir para atender aos objetivos do projeto.
 
-**Índice:**
-
-- [1. Regras de negócio](#1-Regras-de-negócio)
-
-
 ## 1. Regras de negócio
 | ID   | Funcionalidade               | Descrição                                                                 |
 |:----:|------------------------------|---------------------------------------------------------------------------|
