@@ -1,14 +1,5 @@
 Este documento lista todas as funcionalidades que o sistema deve possuir para atender aos objetivos do projeto. A lista está dividida por módulos de acordo com o perfil de usuário que interage com a funcionalidade.
 
-**Índice:**
-- [1. Landing Page](#1-Landing-Page)
-- [2. Módulo Público](#2-Módulo-Autenticação)
-- [3. Módulo Gerenciamento de Voluntárias](#3-Módulo-Gerenciamento-de-Voluntárias)
-- [4. Módulo Gerenciamento de Admins](#4-Módulo-Gerenciamento-de-Admins)
-- [5. Módulo Perfil da Voluntária](#5-Módulo-Perfil-da-Voluntária)
-- [6. Voltar para o Índice da Documentação](../README.md)
-
-
 > **Legenda de Prioridade:**
 > * **Alta:** Essencial para o MVP (Mínimo Produto Viável).
 > * **Média:** Importante, mas pode ficar para a versão 1.1.
