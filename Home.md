@@ -15,4 +15,4 @@ A documentação está dividida nos seguintes módulos:
 | [Requisitos Não Funcionais](%F0%9F%9B%A1%EF%B8%8F-Requisitos-N%C3%A3o-Funcionais-%E2%80%90-MeninasHub) | Restrições técnicas (Performance, Segurança, Stack). |
 | [Banco de Dados](Banco-de-dados) | Diagramas ER e Dicionário de Dados. |
 | [Design & UI (EM DESENVOLVIEMNTO)](https://www.figma.com/) | Protótipos e Guia de Estilo. |
-| [Instalação da Aplicação](Instala%C3%A7%C3%A3o) | Guia para a instalação. |
+| [Instalação](Instala%C3%A7%C3%A3o) | Guia para a instalação. |
