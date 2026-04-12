@@ -1,23 +1,44 @@
-# Instalando o Docker
+# Guia de Instalação e Execução
 
-Siga os passos oficiais no link abaixo para ainstalação do Docker contendo o plugin compose para seu sistema
+## Pré-requisitos
 
-[Docker Compose](https://docs.docker.com/compose/install/)
+Instale o Docker com o plugin Compose seguindo a documentação oficial para o seu sistema operacional:
 
-***
+- [Instalar Docker + Compose](https://docs.docker.com/compose/install/)
 
-# Configurar para utilização sem superusuário (linux)
+---
 
-1. Crie o grupo docker caso o mesmo não exista
-```sudo groupadd docker```
-2. Adicione seu usuário no grupo
-```sudo usermod -aG docker $USER```
-3. faça logout e login ou reinicie o sistema
+## Configuração no Linux — executar sem superusuário
 
-***
+Por padrão, o Docker requer `sudo`. Para usar sem ele, adicione seu usuário ao grupo `docker`:
 
-# Execução da aplicação
-1. Clone o repositório
-```https://github.com/vinicius-10/CertificadoraCompetencia3```
-2. Abra uma um terminal na pasta do repositório
-3. Execute ```docker compose up --build```
+```bash
+# 1. Crie o grupo docker (se ainda não existir)
+sudo groupadd docker
+
+# 2. Adicione seu usuário ao grupo
+sudo usermod -aG docker $USER
+```
+
+> **Atenção:** faça logout e login novamente (ou reinicie o sistema) para as alterações terem efeito.
+
+---
+
+## Executando a aplicação
+
+**1. Clone o repositório**
+```bash
+git clone https://github.com/vinicius-10/CertificadoraCompetencia3
+```
+
+**2. Acesse a pasta do projeto**
+```bash
+cd CertificadoraCompetencia3
+```
+
+**3. Suba os containers**
+```bash
+docker compose up --build
+```
+
+A aplicação estará disponível em `http://localhost:5000`.
