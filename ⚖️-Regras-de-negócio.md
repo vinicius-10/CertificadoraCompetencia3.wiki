@@ -1,5 +1,3 @@
-# ⚖️ Regras de negócio
-
 Este documento lista todas as funcionalidades que o sistema deve possuir para atender aos objetivos do projeto.
 
 **Índice:**
