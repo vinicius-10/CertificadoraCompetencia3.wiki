@@ -1,11 +1,8 @@
 # Instalando o docker
 
-## 💜 Sobre o Projeto
-O Sistema de Controle de Voluntários(as) e Apoiadores(as) foi desenvolvido para gerenciar as atividades do projeto de extensão Meninas Digitais, vinculado à SBC (Sociedade Brasileira de Computação).
+Siga os passos oficiais no link abaixo para ainstalação do Docker contendo o plugin compose para seu sistema
 
-O projeto tem como foco incentivar a participação de meninas, principalmente de escolas públicas, nas áreas de STEM (Ciência, Tecnologia, Engenharia e Matemática), por meio de ações educacionais, oficinas e mentorias.
-
-O sistema tem como finalidade centralizar informações, facilitar a gestão de voluntários e gerar indicadores relevantes sobre participação, permanência e atuação dentro do projeto.
+[Docker Compose](https://docs.docker.com/compose/install/)
 
 ## 🎯 Objetivo
 - Gerenciar voluntários(as) e apoiadores(as)
