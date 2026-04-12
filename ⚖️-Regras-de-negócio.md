@@ -3,7 +3,6 @@ Este documento lista todas as funcionalidades que o sistema deve possuir para at
 **Índice:**
 
 - [1. Regras de negócio](#1-Regras-de-negócio)
-- [2. Voltar para o Índice da Documentação](../README.md)
 
 
 ## 1. Regras de negócio
