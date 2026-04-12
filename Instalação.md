@@ -1,24 +1,4 @@
-# MeninasHub
-
-> MeninasHub é um sistema desenvolvido durante a disciplina de certificadora de competencia 3 para gerenciamento de voluntarios do projeto Meninas Digitais
-
-<div align="left">
-  <img src="https://img.shields.io/badge/Status-Em_Desenvolvimento-yellow" alt="Status">
-  <img src="https://img.shields.io/badge/Backend-flaks-8CBFD3" alt="Flask">
-  <img src="https://img.shields.io/badge/Infra-Docker-blue" alt="Docker">
-  <img src="https://img.shields.io/badge/Linguagem-Python-2b5b84" alt="PHP">
-</div>
-
-
-## 📑 Sumário
-- [Sobre o Projeto](#-sobre-o-projeto)
-- [Objetivo](#-objetivo)
-- [Público-Alvo](#-público-alvo)
-- [Tecnologias Utilizadas](#-tecnologias-utilizadas)
-- [Código](./application)
-- [Documetação](./documentation/README.md)
-
----
+# Instalando o docker
 
 ## 💜 Sobre o Projeto
 O Sistema de Controle de Voluntários(as) e Apoiadores(as) foi desenvolvido para gerenciar as atividades do projeto de extensão Meninas Digitais, vinculado à SBC (Sociedade Brasileira de Computação).
