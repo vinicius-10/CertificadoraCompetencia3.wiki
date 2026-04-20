@@ -141,18 +141,18 @@ Gerenciamento de links de redefinição de senha.
 Logs de auditoria para mudanças de situação no projeto.
 | Coluna | Tipo | PK/FK? | Obrigatório? | Descrição |
 | :--- | :--- | :---: | :---: | :--- |
-|id,INT,PK,Sim,ID auto-incremento.                             |
-|token,VARCHAR(255),UK,Sim,Hash único enviado por e-mail.      |
-|usuario_id,UUID,FK,Sim,Usuário que solicitou a troca.         |
-|data_criacao,TIMESTAMP,-,Sim,Momento da geração do token.     |
-|data_expiracao,TIMESTAMP,-,Sim,Data limite (Criacao + 1 hora).|
-|usado,BOOLEAN,-,Sim,Garante que o token seja usado uma vez.   |
+|id|INT|PK|Sim|ID auto-incremento.                             |
+|token|VARCHAR(255)|UK|Sim|Hash único enviado por e-mail.      |
+|usuario_id|UUID|FK|Sim|Usuário que solicitou a troca.         |
+|data_criacao|TIMESTAMP|-|Sim|Momento da geração do token.     |
+|data_expiracao|TIMESTAMP|-|Sim|Data limite.                   |
+|usado|BOOLEAN|-|Sim|Garante que o token seja usado uma vez.   |
 
 ## Tabela: user_blocks
 Controle de bloqueio temporário por força bruta.
 | Coluna | Tipo | PK/FK? | Obrigatório? | Descrição |
 | :--- | :--- | :---: | :---: | :--- |
-|id,INT,PK,Sim,ID auto-incremento.                                      |
-|usuario_id,UUID,FK,Sim,Usuário que foi bloqueado.                      |
-|data_bloqueio,TIMESTAMP,-,Sim,Início do período de bloqueio.           |
-|desbloqueio_em,TIMESTAMP,-,Sim,Fim do bloqueio (Data bloqueio + 15min).|
+|id|INT|PK|Sim|ID auto-incremento.                                      |
+|usuario_id|UUID|FK|Sim|Usuário que foi bloqueado.                      |
+|data_bloqueio|TIMESTAMP|-|Sim|Início do período de bloqueio.           |
+|desbloqueio_em|TIMESTAMP|-|Sim|Fim do bloqueio.                        |
