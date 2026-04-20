@@ -19,8 +19,8 @@ erDiagram
     USUARIOS {
         uuid id PK
         string ra UK
-        string senha_hash
-        string nome_completo
+        string senha
+        string nome
         string email UK
         string cpf
         string rg
