@@ -85,18 +85,17 @@ erDiagram
 ## 
 | Coluna | Tipo | PK/FK? | Obrigatório? | Descrição |
 | :--- | :--- | :---: | :---: | :--- |
-
-id | UUID | PK | Sim | Identificador único universal.
-ra | VARCHAR(20) | UK | Sim | Registro Acadêmico (Login). Deve ser único.
-senha_hash | VARCHAR(255) | - | Sim | Senha criptografada com Bcrypt.
-nome_completo | VARCHAR(150) | - | Sim | Nome completo da voluntária/admin.
-email | VARCHAR(100) | UK | Sim | E-mail para contato e recuperação. Único.
-cpf | VARCHAR(255) | UK | Sim | CPF (Criptografado em repouso).
-rg | VARCHAR(255) | - | Sim | RG (Criptografado em repouso).
-nacionalidade | VARCHAR(50) | - | Sim | País de origem.
-estado_civil | VARCHAR(30) | - | Não | Estado civil da voluntária.
-profissao | VARCHAR(100) | - | Não | Profissão ou área de atuação.
-perfil | ENUM | - | Sim | 'Coordenadora', 'Admin' ou 'Voluntaria'.
-status | ENUM | - | Sim | 'Ativa', 'Desligada' ou 'Excluída'.
-data_criacao | TIMESTAMP | - | Sim | Data e hora do cadastro inicial.
-data_atualizacao | TIMESTAMP | - | Sim | Última modificação no registro.
+|id | UUID | PK | Sim | Identificador único universal.                      |
+|ra | VARCHAR(20) | UK | Sim | Registro Acadêmico (Login). Deve ser único.  |
+|senha_hash | VARCHAR(255) | - | Sim | Senha criptografada com Bcrypt.      |
+|nome_completo | VARCHAR(150) | - | Sim | Nome completo da voluntária/admin.|
+|email | VARCHAR(100) | UK | Sim | E-mail para contato e recuperação. Único.|
+|cpf | VARCHAR(255) | UK | Sim | CPF (Criptografado em repouso).            |
+|rg | VARCHAR(255) | - | Sim | RG (Criptografado em repouso).               |
+|nacionalidade | VARCHAR(50) | - | Sim | País de origem.                    |
+|estado_civil | VARCHAR(30) | - | Não | Estado civil da voluntária.         |
+|profiss	ao | VARCHAR(100) | - | Não | Profissão ou área de atuação.     |
+|perfil | ENUM | - | Sim | 'Coordenadora', 'Admin' ou 'Voluntaria'.         |
+|status | ENUM | - | Sim | 'Ativa', 'Desligada' ou 'Excluída'.              |
+|data_criacao | TIMESTAMP | - | Sim | Data e hora do cadastro inicial.      |
+|data_atualizacao | TIMESTAMP | - | Sim | Última modificação no registro.   |
