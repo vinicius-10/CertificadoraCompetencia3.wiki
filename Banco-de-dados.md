@@ -10,11 +10,11 @@
 ## Modelo entidade relacionamento
 ```mermaid
 erDiagram
-    USUARIOS ||--|| ENDERECOS : "have"
-    USUARIOS ||--o{ HISTORICO_STATUS : "change"
-    USUARIOS ||--o{ LOGS_ACESSO : "register"
-    USUARIOS ||--o{ RECOVERY_TOKENS : "request"
-    USUARIOS ||--o{ USER_BLOCKS : "undergo"
+    USERS ||--|| ADDRESS : "have"
+    USERS ||--o{ STATUS_HISTORY : "change"
+    USERS ||--o{ ACCESS_LOGS : "register"
+    USERS ||--o{ PASSWORD_RECOVERY_TOKENS : "request"
+    USERS ||--o{ USER_BLOCKS : "undergo"
 
     USERS {
         uuid id PK
