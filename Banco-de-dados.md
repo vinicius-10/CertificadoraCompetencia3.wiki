@@ -88,7 +88,7 @@ erDiagram
 Armazena os dados principais, credenciais e perfil de acesso.
 | Coluna | Tipo | PK/FK? | Obrigatório? | Descrição |
 | :--- | :--- | :---: | :---: | :--- |
-|use_id| UUID | PK | Sim | Identificador único universal.                      |
+|id| UUID | PK | Sim | Identificador único universal.                      |
 |ra| VARCHAR(20) | UK | Sim | Registro Acadêmico (Login). Deve ser único.  |
 |password| VARCHAR(255) | - | Sim | Senha criptografada com Bcrypt.      |
 |name| VARCHAR(150) | - | Sim | Nome completo da voluntária/admin.|
