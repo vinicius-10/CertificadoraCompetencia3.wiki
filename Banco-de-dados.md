@@ -10,149 +10,154 @@
 ## Modelo entidade relacionamento
 ```mermaid
 erDiagram
-    USUARIOS ||--|| ENDERECOS : "possui"
-    USUARIOS ||--o{ HISTORICO_STATUS : "altera"
-    USUARIOS ||--o{ LOGS_ACESSO : "registra"
-    USUARIOS ||--o{ RECOVERY_TOKENS : "solicita"
-    USUARIOS ||--o{ USER_BLOCKS : "sofre"
+    USUARIOS ||--|| ENDERECOS : "have"
+    USUARIOS ||--o{ HISTORICO_STATUS : "change"
+    USUARIOS ||--o{ LOGS_ACESSO : "register"
+    USUARIOS ||--o{ RECOVERY_TOKENS : "request"
+    USUARIOS ||--o{ USER_BLOCKS : "undergo"
 
-    USUARIOS {
+    USERS {
         uuid id PK
-        string ra UK
-        string senha
-        string nome
-        string email UK
-        string cpf
-        string rg
-        string nacionalidade
-        string estado_civil
-        string profissao
-        enum perfil
-        enum status
-        timestamp data_criacao
-        timestamp data_atualizacao
+	string ra UK
+	string password
+	string name
+	string email UK
+	string cpf
+	string rg
+	string nationality
+	string marital
+	string profession
+	enum profile
+	enum status
+	timestamp created_at
+	timestamp update_at
     }
 
-    ENDERECOS {
-        int id PK
-        uuid usuario_id FK
-        string cep
-        string logradouro
-        string numero
-        string complemento
-        string bairro
-        string cidade
-        char estado
-        string pais
+    ADDRESS {
+        uuid  id PK
+        uuid user_id FK
+        string postal_code
+        string street
+        string number
+        string complement
+        string neighborhood
+        string city
+        string state
+        string country
     }
 
-    HISTORICO_STATUS {
-        int id PK
-        uuid usuario_id FK
-        enum status_anterior
-        enum status_novo
-        timestamp data_alteracao
-        uuid alterado_por_id FK
+    STATUS_HISTORY{
+        uuid id PK
+        uuid user_id FK
+        enum previous_status
+        enum new_status
+        timestamp created_at
+        uuid changed_by_user_id FK
     }
 
-    LOGS_ACESSO {
-        int id PK
-        uuid usuario_id FK
-        timestamp data_acesso
-        boolean sucesso
+    ACCESS_LOGS{
+        uuid id PK
+        uuid user_id FK
+        timestamp accessed_at
+        boolean is_successful
     }
 
-    RECOVERY_TOKENS {
-        int id PK
+    PASSWORD_RECOVERY_TOKENS {
+        uuid id PK
+        uuid user_id FK
         string token UK
-        uuid usuario_id FK
-        timestamp data_criacao
-        timestamp data_expiracao
-        boolean usado
+        boolean is_used
+        timestamp created_at
+        timestamp expires_at
     }
 
     USER_BLOCKS {
-        int id PK
-        uuid usuario_id FK
-        timestamp data_bloqueio
+        uuid id PK
+        uuid user_id FK
+        uuid blocked_by_id FK
+        timestamp blocked_at 
         timestamp desbloqueio_em
+        
     }
 ```
 
 
 ## 📕 Dicionário de Dados
 
-## Tabela: usuarios
+## Tabela: USERS
 Armazena os dados principais, credenciais e perfil de acesso.
 | Coluna | Tipo | PK/FK? | Obrigatório? | Descrição |
 | :--- | :--- | :---: | :---: | :--- |
-|id | UUID | PK | Sim | Identificador único universal.                      |
-|ra | VARCHAR(20) | UK | Sim | Registro Acadêmico (Login). Deve ser único.  |
-|senha_hash | VARCHAR(255) | - | Sim | Senha criptografada com Bcrypt.      |
-|nome_completo | VARCHAR(150) | - | Sim | Nome completo da voluntária/admin.|
+|use_id| UUID | PK | Sim | Identificador único universal.                      |
+|ra| VARCHAR(20) | UK | Sim | Registro Acadêmico (Login). Deve ser único.  |
+|password| VARCHAR(255) | - | Sim | Senha criptografada com Bcrypt.      |
+|name| VARCHAR(150) | - | Sim | Nome completo da voluntária/admin.|
 |email | VARCHAR(100) | UK | Sim | E-mail para contato e recuperação. Único.|
 |cpf | VARCHAR(255) | UK | Sim | CPF (Criptografado em repouso).            |
 |rg | VARCHAR(255) | - | Sim | RG (Criptografado em repouso).               |
-|nacionalidade | VARCHAR(50) | - | Sim | País de origem.                    |
-|estado_civil | VARCHAR(30) | - | Não | Estado civil da voluntária.         |
-|profiss	ao | VARCHAR(100) | - | Não | Profissão ou área de atuação.     |
-|perfil | ENUM | - | Sim | 'Coordenadora', 'Admin' ou 'Voluntaria'.         |
+|nationality| VARCHAR(50) | - | Sim | País de origem.                    |
+|marital | VARCHAR(30) | - | Não | Estado civil da voluntária.         |
+|profession | VARCHAR(100) | - | Não | Profissão ou área de atuação.     |
+|profile | ENUM | - | Sim | 'Coordenadora', 'Admin' ou 'Voluntaria'.         |
 |status | ENUM | - | Sim | 'Ativa', 'Desligada' ou 'Excluída'.              |
-|data_criacao | TIMESTAMP | - | Sim | Data e hora do cadastro inicial.      |
-|data_atualizacao | TIMESTAMP | - | Sim | Última modificação no registro.   |
+|created_at| TIMESTAMP | - | Sim | Data e hora do cadastro inicial.      |
+|update_at| TIMESTAMP | - | Sim | Última modificação no registro.   |
 
-## Tabela: enderecos
+
+## Tabela: ADDRESS
 Armazena a localização das voluntárias (Relacionamento 1:1).
 | Coluna | Tipo | PK/FK? | Obrigatório? | Descrição |
 | :--- | :--- | :---: | :---: | :--- |
-|id|INT|PK|Sim|ID auto-incremento.                          |
-|usuario_id|UUID|FK|Sim|Referência ao ID da tabela usuarios.|
-|cep|VARCHAR(8)|-|Sim|Código de Endereçamento Postal.       |
-|logradouro|VARCHAR(150)|-|Sim|"Nome da rua| avenida| etc." |
-|numero|VARCHAR(20)|-|Sim|Número da residência ou 'S/N'.    |
-|complemento|VARCHAR(100)|-|Não|"Apto| Bloco| Casa 2| etc." |
-|bairro|VARCHAR(100)|-|Sim|Bairro ou distrito.              |
-|cidade|VARCHAR(100)|-|Sim|Cidade de residência.            |
-|estado|CHAR(2)|-|Sim|"Sigla do estado (Ex: SP| PR)."       |
-|pais|VARCHAR(50)|-|Sim|País (Default: 'Brasil').           |
+|id|uuid|PK|Sim|  Identificador único universal.               |
+|user_id|UUID|FK|Sim|Referência ao ID da tabela usuarios.|
+|postal_code|VARCHAR(8)|-|Sim|Código de Endereçamento Postal.       |
+|street|VARCHAR(150)|-|Sim|"Nome da rua| avenida| etc." |
+|number|VARCHAR(20)|-|Sim|Número da residência ou 'S/N'.    |
+|complement|VARCHAR(100)|-|Não|"Apto| Bloco| Casa 2| etc." |
+|neighborhood|VARCHAR(100)|-|Sim|Bairro ou distrito.              |
+|city|VARCHAR(100)|-|Sim|Cidade de residência.            |
+|state|VARCHAR(100)|-|Sim|"Sigla do estado (Ex: SP| PR)."       |
+|country|VARCHAR(50)|-|Sim|País (Default: 'Brasil').           |
 
-## Tabela: historico_status
-Logs de auditoria para mudanças de situação no projeto.
+## Tabela: STATUS_HISTORY
+Logs para auditoria e relatórios do projeto.
 | Coluna | Tipo | PK/FK? | Obrigatório? | Descrição |
 | :--- | :--- | :---: | :---: | :--- |
-|id|INT|PK|Sim|ID auto-incremento.                                   |
-|usuario_id|UUID|FK|Sim|Usuário que sofreu a alteração.              |
-|status_anterior|ENUM|-|Sim|Status antes da mudança.                 |
-|status_novo|ENUM|-|Sim|Status após a mudança.                       |
-|data_alteracao|TIMESTAMP|-|Sim|Momento exato da mudança.            |
-|alterado_por_id|UUID|FK|Sim|Referência ao ID do usuário que alterou.|
+|id|UUID|PK|Sim|Identificador único universal.                                 |
+|user_id|UUID|FK|Sim|Usuário que sofreu a alteração.              |
+|changed_by_user_id|UUID|FK|Sim|Referência ao ID do usuário que alterou.|
+|previous_status|ENUM|-|Sim|Status antes da mudança.                 |
+|new_status|ENUM|-|Sim|Status após a mudança.                       |
+|created_at|TIMESTAMP|-|Sim|Momento exato da mudança.            |
+
+## tabela: ACCESS_LOGS
+Para controle de segurança e auditoria (Módulo Autenticação).
+| Coluna | Tipo | PK/FK? | Obrigatório? | Descrição |
+| :--- | :--- | :---: | :---: | :--- |
+|id|UUID|PK|Sim|Identificador único universal.                                 |
+|user_id|UUID|FK|Sim|Usuário que tentou realizar login.              |
+|accessed_at|TIMESTAMP|-|Sim|Momento exato que tentou logar.            |
+|is_successful|BOOLEAN|-|Sim|Autenticação foi aprovada com sucesso   |
 
 
-## Tabela: recovery_tokens
+## Tabela: PASSWORD_RECOVERY_TOKENS
 Gerenciamento de links de redefinição de senha.
 | Coluna | Tipo | PK/FK? | Obrigatório? | Descrição |
 | :--- | :--- | :---: | :---: | :--- |
-|id|INT|PK|Sim|ID auto-incremento.                             |
-|usuario_id|UUID|FK|Sim|Usuário que tentou o acesso.           |
-|data_acesso|TIMESTAMP|-|Sim|Data e hora da tentativa.         |
-|sucesso|BOOLEAN|-|Sim|"true para sucesso| false para erro."   |
-
-## Tabela: historico_status
-Logs de auditoria para mudanças de situação no projeto.
-| Coluna | Tipo | PK/FK? | Obrigatório? | Descrição |
-| :--- | :--- | :---: | :---: | :--- |
-|id|INT|PK|Sim|ID auto-incremento.                             |
+|id|UUID|PK|Sim|Identificador único universal.                  |
+|user_id|UUID|FK|Sim|Usuário que solicitou a troca.         |
 |token|VARCHAR(255)|UK|Sim|Hash único enviado por e-mail.      |
-|usuario_id|UUID|FK|Sim|Usuário que solicitou a troca.         |
-|data_criacao|TIMESTAMP|-|Sim|Momento da geração do token.     |
-|data_expiracao|TIMESTAMP|-|Sim|Data limite.                   |
-|usado|BOOLEAN|-|Sim|Garante que o token seja usado uma vez.   |
+|is_used|BOOLEAN|-|Sim|Garante que o token seja usado uma vez.   |
+|created_at|TIMESTAMP|-|Sim|Momento da geração do token.     |
+|expires_at|TIMESTAMP|-|Sim|Data limite.                   |
 
-## Tabela: user_blocks
+
+## Tabela: USER_BLOCKS
 Controle de bloqueio temporário por força bruta.
 | Coluna | Tipo | PK/FK? | Obrigatório? | Descrição |
 | :--- | :--- | :---: | :---: | :--- |
-|id|INT|PK|Sim|ID auto-incremento.                                      |
-|usuario_id|UUID|FK|Sim|Usuário que foi bloqueado.                      |
-|data_bloqueio|TIMESTAMP|-|Sim|Início do período de bloqueio.           |
+|id|INT|PK|Sim|Identificador único universal.                                |
+|user_id|UUID|FK|Sim|Usuário que foi bloqueado.                      |
+|blocked_by_id |UUID|FK|Sim|Usuaroi que bloqueou. |
+|blocked_at|TIMESTAMP|-|Sim|Início do período de bloqueio.           |
 |desbloqueio_em|TIMESTAMP|-|Sim|Fim do bloqueio.                        |
