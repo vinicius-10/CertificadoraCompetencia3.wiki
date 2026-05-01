@@ -24,7 +24,7 @@ erDiagram
 	string email UK
 	string cpf
 	string rg
-	string nationality
+	enum nationality
 	string marital
 	string profession
 	enum profile
@@ -95,7 +95,7 @@ Armazena os dados principais, credenciais e perfil de acesso.
 |cpf | VARCHAR(255) | UK | Sim | CPF (Criptografado em repouso).            |
 |rg | VARCHAR(255) | UK  | Sim | RG (Criptografado em repouso).               |
 |nationality| VARCHAR(50) | - | Sim | País de origem.                    |
-|marital | VARCHAR(30) | - | Não | Estado civil da voluntária.         |
+|enum| VARCHAR(30) | - | Não |'Solteiro(a)','Casado(a)', 'Divorciado(a)', 'Viúvo(a)', 'União Estável'          |
 |profession | VARCHAR(100) | - | Não | Profissão ou área de atuação.     |
 |profile | ENUM | - | Sim | 'Coordenadora', 'Admin' ou 'Voluntaria'.         |
 |status | ENUM | - | Sim | 'Ativa', 'Desligada' ou 'Excluída'.              |
