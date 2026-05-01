@@ -93,7 +93,7 @@ Armazena os dados principais, credenciais e perfil de acesso.
 |name| VARCHAR(150) | - | Sim | Nome completo da voluntária/admin.|
 |email | VARCHAR(100) | UK | Sim | E-mail para contato e recuperação. Único.|
 |cpf | VARCHAR(255) | UK | Sim | CPF (Criptografado em repouso).            |
-|rg | VARCHAR(255) | - | Sim | RG (Criptografado em repouso).               |
+|rg | VARCHAR(255) | UK  | Sim | RG (Criptografado em repouso).               |
 |nationality| VARCHAR(50) | - | Sim | País de origem.                    |
 |marital | VARCHAR(30) | - | Não | Estado civil da voluntária.         |
 |profession | VARCHAR(100) | - | Não | Profissão ou área de atuação.     |
