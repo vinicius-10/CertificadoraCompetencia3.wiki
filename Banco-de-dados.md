@@ -18,7 +18,8 @@ erDiagram
 
     USERS {
         uuid id PK
-	string ra UK
+        enum type_user
+	string code_institutional UK
 	string password
 	string name
 	string email UK
@@ -58,6 +59,7 @@ erDiagram
     ACCESS_LOGS{
         uuid id PK
         uuid user_id FK
+        string attempted__user
         timestamp accessed_at
         boolean is_successful
     }
@@ -88,7 +90,7 @@ Armazena os dados principais, credenciais e perfil de acesso.
 | Coluna | Tipo | PK/FK? | Obrigatório? | Descrição |
 | :--- | :--- | :---: | :---: | :--- |
 |id| UUID | PK | Sim | Identificador único universal.                      |
-|ra| VARCHAR(20) | UK | Sim | Registro Acadêmico (Login). Deve ser único.  |
+|code_institutional| VARCHAR(20) | UK | Sim | Registro Acadêmico (Login). Deve ser único.  |
 |password| VARCHAR(255) | - | Sim | Senha criptografada com Bcrypt.      |
 |name| VARCHAR(150) | - | Sim | Nome completo da voluntária/admin.|
 |email | VARCHAR(100) | UK | Sim | E-mail para contato e recuperação. Único.|
@@ -134,7 +136,8 @@ Para controle de segurança e auditoria (Módulo Autenticação).
 | Coluna | Tipo | PK/FK? | Obrigatório? | Descrição |
 | :--- | :--- | :---: | :---: | :--- |
 |id|UUID|PK|Sim|Identificador único universal.                                 |
-|user_id|UUID|FK|Sim|Usuário que tentou realizar login.              |
+|user_id|UUID|FK|Não|Usuário que tentou realizar login.              |
+|attempted__user|VARCHAR(255)|-| Sim | CPF que foi utilizado para login |
 |accessed_at|TIMESTAMP|-|Sim|Momento exato que tentou logar.            |
 |is_successful|BOOLEAN|-|Sim|Autenticação foi aprovada com sucesso   |
 
