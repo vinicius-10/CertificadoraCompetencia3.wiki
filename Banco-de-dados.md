@@ -77,7 +77,7 @@ erDiagram
         uuid id PK
         uuid user_id FK
         timestamp blocked_at 
-        timestamp desbloqueio_em
+        timestamp unlocked_at
         
     }
 ```
@@ -161,4 +161,4 @@ Controle de bloqueio temporário por força bruta.
 |id|INT|PK|Sim|Identificador único universal.                                |
 |user_id|UUID|FK|Sim|Usuário que foi bloqueado.                      |
 |blocked_at|TIMESTAMP|-|Sim|Início do período de bloqueio.           |
-|desbloqueio_em|TIMESTAMP|-|Sim|Fim do bloqueio.                        |
+|unlocked_at|TIMESTAMP|-|Sim|Fim do bloqueio.                        |
