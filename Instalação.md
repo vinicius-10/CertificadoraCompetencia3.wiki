@@ -1,5 +1,6 @@
 # Guia de Instalação e Execução
-
+link do vídeo com guia para instalação
+`[Link youtube](https://youtu.be/qleSpB91asA)`
 ## Pré-requisitos
 
 Instale o Docker com o plugin Compose seguindo a documentação oficial para o seu sistema operacional:
