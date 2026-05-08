@@ -1,4 +1,4 @@
-# Guia de Instalação e Execução
+# Guia de Instalação no Linux e Execução
 link do vídeo com guia para instalação
 - [Link youtube tutorial de instalação](https://youtu.be/qleSpB91asA)
 ## Pré-requisitos
