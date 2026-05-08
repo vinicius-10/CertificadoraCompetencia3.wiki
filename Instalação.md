@@ -3,7 +3,7 @@ link do vídeo com guia para instalação
 - [Link youtube tutorial de instalação](https://youtu.be/qleSpB91asA)
 ## Pré-requisitos
 
-Instale o Docker com o plugin Compose seguindo a documentação oficial para o seu sistema operacional:
+Instale o Docker (ver.29.4) com o plugin Compose seguindo a documentação oficial para o seu sistema operacional:
 
 - [Instalar Docker + Compose](https://docs.docker.com/compose/install/)
 
