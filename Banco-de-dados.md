@@ -112,7 +112,6 @@ departure_at | TIMESTAMP WITH TIMEZONE | Nullable | - | Data/hora de desligament
 created_at | TIMESTAMP WITH TIMEZONE | Not Null | datetime.now(utc) | Data de criação do registro.
 update_at | TIMESTAMP WITH TIMEZONE | Not Null | datetime.now(utc) | Data da última atualização (auto-update).
 
-
 ## Tabela: ADDRESS
 Armazena a localização das voluntárias (Relacionamento 1:1).
 | Coluna | Tipo | PK/FK? | Obrigatório? | Descrição |
