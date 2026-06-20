@@ -18,20 +18,23 @@ erDiagram
 
     USERS {
         uuid id PK
-        enum type_user
-	string code_institutional UK
-	string password
-	string name
-	string email UK
-	string cpf
-	string rg
-	enum nationality
-	string marital
-	string profession
-	enum profile
-	enum status
-	timestamp created_at
-	timestamp update_at
+        string code_institutional UK
+        string password_hash
+        string name
+        string email UK
+        string cpf UK
+        string rg UK
+        string nationality
+        enum marital
+        string profession
+        enum sector
+        enum position
+        enum profile
+        enum status
+        timestamp entry_at
+        timestamp departure_at
+        timestamp created_at
+        timestamp update_at
     }
 
     ADDRESS {
@@ -87,22 +90,27 @@ erDiagram
 
 ## Tabela: USERS
 Armazena os dados principais, credenciais e perfil de acesso.
-| Coluna | Tipo | PK/FK? | Obrigatório? | Descrição |
-| :--- | :--- | :---: | :---: | :--- |
-|id| UUID | PK | Sim | Identificador único universal.                      |
-|code_institutional| VARCHAR(20) | UK | Sim | Registro Acadêmico (Login). Deve ser único.  |
-|password| VARCHAR(255) | - | Sim | Senha criptografada com Bcrypt.      |
-|name| VARCHAR(150) | - | Sim | Nome completo da voluntária/admin.|
-|email | VARCHAR(100) | UK | Sim | E-mail para contato e recuperação. Único.|
-|cpf | VARCHAR(255) | UK | Sim | CPF (Criptografado em repouso).            |
-|rg | VARCHAR(255) | UK  | Sim | RG (Criptografado em repouso).               |
-|nationality| VARCHAR(50) | - | Sim | País de origem.                    |
-|enum| VARCHAR(30) | - | Não |'Solteiro(a)','Casado(a)', 'Divorciado(a)', 'Viúvo(a)', 'União Estável'          |
-|profession | VARCHAR(100) | - | Não | Profissão ou área de atuação.     |
-|profile | ENUM | - | Sim | 'Coordenadora', 'Admin' ou 'Voluntaria'.         |
-|status | ENUM | - | Sim | 'Ativa', 'Desligada' ou 'Excluída'.              |
-|created_at| TIMESTAMP | - | Sim | Data e hora do cadastro inicial.      |
-|update_at| TIMESTAMP | - | Sim | Última modificação no registro.   |
+
+Campo | Tipo | Restrições | Padrão (Default) | Descrição
+-- | -- | -- | -- | --
+id | UUID | PK, Not Null | uuid.uuid4 | Identificador único do usuário.
+code_institutional | VARCHAR(20) | Unique, Nullable | - | Código institucional/funcional do usuário.
+password_hash | VARCHAR(255) | Not Null | - | Hash da senha de acesso.
+name | VARCHAR(150) | Not Null | - | Nome completo.
+email | VARCHAR(100) | Unique, Not Null | - | E-mail institucional ou pessoal.
+cpf | VARCHAR(255) | Unique, Not Null | - | CPF (criptografado ou string pura).
+rg | VARCHAR(255) | Unique, Not Null | - | RG (criptografado ou string pura).
+nationality | VARCHAR(50) | Not Null | - | Nacionalidade.
+marital | ENUM (UserMarital) | Nullable | - | Estado civil do usuário.
+profession | VARCHAR(100) | Nullable | - | Profissão.
+sector | ENUM (UserSector) | Nullable | - | Setor de alocação.
+position | ENUM (UserPosition) | Nullable | - | Cargo ocupado.
+profile | ENUM (UserProfile) | Not Null | - | Perfil de permissão/acesso.
+status | ENUM (UserStatus) | Not Null | - | Status do usuário (ex: Ativo/Inativo).
+entry_at | TIMESTAMP WITH TIMEZONE | Not Null | datetime.now(utc) | Data/hora de entrada na instituição.
+departure_at | TIMESTAMP WITH TIMEZONE | Nullable | - | Data/hora de desligamento/saída.
+created_at | TIMESTAMP WITH TIMEZONE | Not Null | datetime.now(utc) | Data de criação do registro.
+update_at | TIMESTAMP WITH TIMEZONE | Not Null | datetime.now(utc) | Data da última atualização (auto-update).
 
 
 ## Tabela: ADDRESS
