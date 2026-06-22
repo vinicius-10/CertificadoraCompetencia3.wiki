@@ -57,3 +57,10 @@ Este documento lista todas as funcionalidades que o sistema deve possuir para at
 | RF029 | Restrição de Acesso a Terceiros | Impedir que a voluntária comum acesse dados de outras voluntárias em qualquer circunstância | RF | Alta | [ ] |
 | RF030 | Restrição de Funcionalidades | Impedir que a voluntária comum acesse funcionalidades de cadastro, edição de terceiros ou alteração de status | RF | Alta | [ ] |
 | RF031 | Alteração de Senha Própria | Permitir que a voluntária comum altere sua própria senha a qualquer momento | RF | Alta | [ ] |
+
+
+
+## 6. Regras gerais
+| ID   | Funcionalidade               | Descrição                                                                 | Tipo | Prioridade | Status |
+|:----:|------------------------------|---------------------------------------------------------------------------|:----:|:-----------:|:------:|
+| RF032 | Politica de senha | Senha deve ter entre 6 e 50 caracteres | RF | Alta | [ ] |
