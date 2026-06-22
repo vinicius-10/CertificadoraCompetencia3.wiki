@@ -63,4 +63,4 @@ Este documento lista todas as funcionalidades que o sistema deve possuir para at
 ## 6. Regras gerais
 | ID   | Funcionalidade               | Descrição                                                                 | Tipo | Prioridade | Status |
 |:----:|------------------------------|---------------------------------------------------------------------------|:----:|:-----------:|:------:|
-| RF032 | Politica de senha | Senha deve ter entre 6 e 50 caracteres | RF | Alta | [ ] |
+| RF032 | Politica de senha | Senha deve ter entre 6 e 250 caracteres | RF | Alta | [ ] |
