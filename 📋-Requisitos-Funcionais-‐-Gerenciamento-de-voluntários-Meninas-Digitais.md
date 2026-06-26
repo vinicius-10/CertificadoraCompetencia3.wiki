@@ -39,7 +39,7 @@ Este documento lista todas as funcionalidades que o sistema deve possuir para at
 | RF019 | Listagem de Voluntárias | Exibir lista completa de voluntárias com indicação visual de status, ocultando Excluídas por padrão | RF | Alta | [ ] |
 | RF020 | Filtro por Status | Permitir filtrar a lista de voluntárias por status: Ativa, Desligada ou Excluída | RF | Média | [ ] |
 | RF021 | Busca de Voluntária | Permitir buscar voluntárias pelo nome ou RA na listagem | RF | Média | [ ] |
-| RF022 | Exportação de Lista | Permitir que Coordenadora e Admins exportem a lista de voluntárias nos formatos Excel (.xlsx) e PDF | RF | Média | [ ] |
+| RF022 | Exportação de Lista | Permitir que Coordenadora e Admins exportem a lista de voluntárias nos formatos CSV e PDF | RF | Média | [ ] |
 | RF023 | Confirmação de Ação Crítica | Exibir janela de confirmação antes de executar as ações de Desligar ou Excluir uma voluntária | RF | Média | [ ] |
 
 ## 4. Módulo Gerenciamento de Admins
