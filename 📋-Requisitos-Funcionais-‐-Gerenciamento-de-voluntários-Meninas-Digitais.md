@@ -31,16 +31,16 @@ Este documento lista todas as funcionalidades que o sistema deve possuir para at
 |:----:|------------------------------|---------------------------------------------------------------------------|:----:|:-----------:|:------:|
 | RF012 | Cadastro de Voluntária | Permitir que Coordenadora e Admins cadastrem novas voluntárias com nome completo, RA, CPF, RG, e-mail, nacionalidade, estado civil, profissão e endereço completo | RF | Alta | [x] |
 | RF013 | Validação de CPF | Validar o CPF informado quanto ao formato e unicidade, não permitindo CPF duplicado | RF | Alta | [x] |
-~~| RF014 | Validação de RA | Validar o RA informado quanto à unicidade, não permitindo RA duplicado | RF | Alta | [ ] |~~
-| RF015 | Geração de Senha Padrão | Gerar automaticamente a senha padrão da voluntária ao concluir o cadastro | RF | Alta | [ ] |
-| RF016 | Edição de Voluntária | Permitir que Coordenadora e Admins editem os dados cadastrais de qualquer voluntária | RF | Alta | [ ] |
-| RF017 | Alteração de Status | Permitir alteração do status de uma voluntária entre: Ativa, Desligada e Excluída | RF | Alta | [ ] |
+| RF014 | Validação de RA | Validar o RA informado quanto à unicidade, não permitindo RA duplicado | RF | Alta | [ ] |
+| RF015 | Geração de Senha Padrão | Gerar automaticamente a senha padrão da voluntária ao concluir o cadastro | RF | Alta | [x] |
+| RF016 | Edição de Voluntária | Permitir que Coordenadora e Admins editem os dados cadastrais de qualquer voluntária | RF | Alta | [x] |
+| RF017 | Alteração de Status | Permitir alteração do status de uma voluntária entre: Ativa, Desligada e Excluída | RF | Alta | [x] |
 | RF018 | Bloqueio ao Excluir | Bloquear imediatamente o acesso de voluntárias com status Excluída, mantendo seus dados no banco para histórico | RF | Alta | [ ] |
-| RF019 | Listagem de Voluntárias | Exibir lista completa de voluntárias com indicação visual de status, ocultando Excluídas por padrão | RF | Alta | [ ] |
-| RF020 | Filtro por Status | Permitir filtrar a lista de voluntárias por status: Ativa, Desligada ou Excluída | RF | Média | [ ] |
+| RF019 | Listagem de Voluntárias | Exibir lista completa de voluntárias com indicação visual de status, ocultando Excluídas por padrão | RF | Alta | [x] |
+| RF020 | Filtro por Status | Permitir filtrar a lista de voluntárias por status: Ativa, Desligada ou Excluída | RF | Média | [x] |
 | RF021 | Busca de Voluntária | Permitir buscar voluntárias pelo nome ou RA na listagem | RF | Média | [ ] |
-| RF022 | Exportação de Lista | Permitir que Coordenadora e Admins exportem a lista de voluntárias nos formatos CSV e PDF | RF | Média | [ ] |
-| RF023 | Confirmação de Ação Crítica | Exibir janela de confirmação antes de executar as ações de Desligar ou Excluir uma voluntária | RF | Média | [ ] |
+| RF022 | Exportação de Lista | Permitir que Coordenadora e Admins exportem a lista de voluntárias nos formatos CSV e PDF | RF | Média | [x] |
+| RF023 | Confirmação de Ação Crítica | Exibir janela de confirmação antes de executar as ações de Desligar ou Excluir uma voluntária | RF | Média | [x] |
 
 ## 4. Módulo Gerenciamento de Admins
 | ID   | Funcionalidade               | Descrição                                                                 | Tipo | Prioridade | Status |
@@ -53,14 +53,14 @@ Este documento lista todas as funcionalidades que o sistema deve possuir para at
 ## 5. Módulo Perfil da Voluntária
 | ID   | Funcionalidade               | Descrição                                                                 | Tipo | Prioridade | Status |
 |:----:|------------------------------|---------------------------------------------------------------------------|:----:|:-----------:|:------:|
-| RF028 | Visualização do Próprio Perfil | Exibir para a voluntária comum exclusivamente os seus próprios dados cadastrais após o login | RF | Alta | [ ] |
-| RF029 | Restrição de Acesso a Terceiros | Impedir que a voluntária comum acesse dados de outras voluntárias em qualquer circunstância | RF | Alta | [ ] |
-| RF030 | Restrição de Funcionalidades | Impedir que a voluntária comum acesse funcionalidades de cadastro, edição de terceiros ou alteração de status | RF | Alta | [ ] |
-| RF031 | Alteração de Senha Própria | Permitir que a voluntária comum altere sua própria senha a qualquer momento | RF | Alta | [ ] |
+| RF028 | Visualização do Próprio Perfil | Exibir para a voluntária comum exclusivamente os seus próprios dados cadastrais após o login | RF | Alta | [x] |
+| RF029 | Restrição de Acesso a Terceiros | Impedir que a voluntária comum acesse dados de outras voluntárias em qualquer circunstância | RF | Alta | [x] |
+| RF030 | Restrição de Funcionalidades | Impedir que a voluntária comum acesse funcionalidades de cadastro, edição de terceiros ou alteração de status | RF | Alta | [x] |
+| RF031 | Alteração de Senha Própria | Permitir que a voluntária comum altere sua própria senha a qualquer momento | RF | Alta | [x] |
 
 
 
 ## 6. Regras gerais
 | ID   | Funcionalidade               | Descrição                                                                 | Tipo | Prioridade | Status |
 |:----:|------------------------------|---------------------------------------------------------------------------|:----:|:-----------:|:------:|
-| RF032 | Politica de senha | Senha deve ter entre 6 e 250 caracteres | RF | Alta | [ ] |
+| RF032 | Politica de senha | Senha deve ter entre 6 e 250 caracteres | RF | Alta | [x] |
