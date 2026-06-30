@@ -37,7 +37,15 @@ git clone https://github.com/vinicius-10/CertificadoraCompetencia3
 cd CertificadoraCompetencia3
 ```
 
-**3. Suba os containers**
+**3. Preencha o env.example**
+
+Edite o arquivo, ajuste as configurações conforme necessário e renomeie-o para .env usando o comando:
+
+```bash
+mv env.example .env
+```
+
+**4. Suba os containers**
 ```bash
 docker compose up --build
 ```
