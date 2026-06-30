@@ -35,20 +35,20 @@ Este documento lista todas as funcionalidades que o sistema deve possuir para at
 | RF015 | Geração de Senha Padrão | Gerar automaticamente a senha padrão da voluntária ao concluir o cadastro | RF | Alta | [x] |
 | RF016 | Edição de Voluntária | Permitir que Coordenadora e Admins editem os dados cadastrais de qualquer voluntária | RF | Alta | [x] |
 | RF017 | Alteração de Status | Permitir alteração do status de uma voluntária entre: Ativa, Desligada e Excluída | RF | Alta | [x] |
-| RF018 | Bloqueio ao Excluir | Bloquear imediatamente o acesso de voluntárias com status Excluída, mantendo seus dados no banco para histórico | RF | Alta | [ ] |
+| RF018 | Bloqueio ao Excluir | Bloquear imediatamente o acesso de voluntárias com status Excluída, mantendo seus dados no banco para histórico | RF | Alta | [x] |
 | RF019 | Listagem de Voluntárias | Exibir lista completa de voluntárias com indicação visual de status, ocultando Excluídas por padrão | RF | Alta | [x] |
 | RF020 | Filtro por Status | Permitir filtrar a lista de voluntárias por status: Ativa, Desligada ou Excluída | RF | Média | [x] |
-| RF021 | Busca de Voluntária | Permitir buscar voluntárias pelo nome ou RA na listagem | RF | Média | [ ] |
+| RF021 | Busca de Voluntária | Permitir buscar voluntárias pelo nome ou RA na listagem | RF | Média | [x] |
 | RF022 | Exportação de Lista | Permitir que Coordenadora e Admins exportem a lista de voluntárias nos formatos CSV e PDF | RF | Média | [x] |
 | RF023 | Confirmação de Ação Crítica | Exibir janela de confirmação antes de executar as ações de Desligar ou Excluir uma voluntária | RF | Média | [x] |
 
 ## 4. Módulo Gerenciamento de Admins
 | ID   | Funcionalidade               | Descrição                                                                 | Tipo | Prioridade | Status |
 |:----:|------------------------------|---------------------------------------------------------------------------|:----:|:-----------:|:------:|
-| RF024 | Cadastro de Admin | Permitir que somente a Coordenadora cadastre novas usuárias com perfil Admin | RF | Alta | [ ] |
-| RF025 | Alteração de Perfil | Permitir que somente a Coordenadora promova ou rebaixe o perfil de uma usuária entre Admin e Voluntária | RF | Alta | [ ] |
-| RF026 | Remoção de Admin | Permitir que somente a Coordenadora desative ou remova o acesso de uma Admin | RF | Alta | [ ] |
-| RF027 | Listagem de Admins | Exibir para a Coordenadora uma lista separada de todas as Admins cadastradas com indicação de status | RF | Média | [ ] |
+| RF024 | Cadastro de Admin | Permitir que somente a Coordenadora cadastre novas usuárias com perfil Admin | RF | Alta | [x] |
+| RF025 | Alteração de Perfil | Permitir que somente a Coordenadora promova ou rebaixe o perfil de uma usuária entre Admin e Voluntária | RF | Alta | [x] |
+| RF026 | Remoção de Admin | Permitir que somente a Coordenadora desative ou remova o acesso de uma Admin | RF | Alta | [x] |
+| RF027 | Listagem de Admins | Exibir para a Coordenadora uma lista separada de todas as Admins cadastradas com indicação de status | RF | Média | [x] |
 
 ## 5. Módulo Perfil da Voluntária
 | ID   | Funcionalidade               | Descrição                                                                 | Tipo | Prioridade | Status |
