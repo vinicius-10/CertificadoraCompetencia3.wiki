@@ -10,28 +10,28 @@ Este documento lista todas as funcionalidades que o sistema deve possuir para at
 ## 1. Landing Page
 | ID   | Funcionalidade               | Descrição                                                                 | Tipo | Prioridade | Status |
 |:----:|------------------------------|---------------------------------------------------------------------------|:----:|:-----------:|:------:|
-| RF001 | Exibição da Landing Page | Exibir uma página pública com informações institucionais do projeto, acessível sem autenticação | Rel  | Alta        | [ ]    |
-| RF002 | Acesso ao Login | Exibir link ou botão na landing page que redireciona para a tela de login | Rel  | Alta        | [ ]    |
-| RF003 | Conteúdo Estático | O conteúdo da landing page deve ser estático, gerenciado diretamente no código-fonte                | Rel  | Média        | [ ]    |
+| RF001 | Exibição da Landing Page | Exibir uma página pública com informações institucionais do projeto, acessível sem autenticação | Rel  | Alta        | [x]    |
+| RF002 | Acesso ao Login | Exibir link ou botão na landing page que redireciona para a tela de login | Rel  | Alta        | [x]    |
+| RF003 | Conteúdo Estático | O conteúdo da landing page deve ser estático, gerenciado diretamente no código-fonte                | Rel  | Média        | [x]    |
 
 ## 2. Módulo Autenticação
 | ID   | Funcionalidade               | Descrição                                                                 | Tipo | Prioridade | Status |
 |:----:|------------------------------|---------------------------------------------------------------------------|:----:|:-----------:|:------:|
-| RF004 | Login | Permitir que usuárias realizem login com CPF e senha | RF | Alta | [ ] |
-| RF005 | Redirecionamento por Perfil | Redirecionar a usuária após login para a tela correspondente ao seu perfil | RF | Alta | [ ] |
-| RF006 | Senha Padrão | Gerar automaticamente a senha padrão no cadastro: primeiro nome + último nome, minúsculos, sem espaços e sem acentos | RF | Alta | [ ] |
-| RF007 | Alteração de Senha | Permitir que a usuária altere sua própria senha a qualquer momento | RF | Alta | [ ] |
-| RF008 | Recuperação de Senha | Permitir recuperação de senha via e-mail, com link de redefinição de uso único e validade máxima de 1 hora | RF | Alta | [ ] |
-| RF009 | Bloqueio por Tentativas | Bloquear o acesso após 5 tentativas de login incorretas consecutivas, exigindo aguardar 15 minutos | RF | Média | [ ] |
-| RF010 | Logout | Permitir que a usuária encerre sua sessão a qualquer momento | RF | Alta | [ ] |
-| RF011 | Expiração de Sessão | Encerrar automaticamente a sessão após 8 horas, exigindo novo login | RF | Média | [ ] |
+| RF004 | Login | Permitir que usuárias realizem login com CPF e senha | RF | Alta | [x] |
+| RF005 | Redirecionamento por Perfil | Redirecionar a usuária após login para a tela correspondente ao seu perfil | RF | Alta | [x] |
+| RF006 | Senha Padrão | Gerar automaticamente a senha padrão no cadastro: primeiro nome + último nome, minúsculos, sem espaços e sem acentos | RF | Alta | [x] |
+| RF007 | Alteração de Senha | Permitir que a usuária altere sua própria senha a qualquer momento | RF | Alta | [x] |
+| RF008 | Recuperação de Senha | Permitir recuperação de senha via e-mail, com link de redefinição de uso único e validade máxima de 1 hora | RF | Alta | [x] |
+| RF009 | Bloqueio por Tentativas | Bloquear o acesso após 5 tentativas de login incorretas consecutivas, exigindo aguardar 15 minutos | RF | Média | [x] |
+| RF010 | Logout | Permitir que a usuária encerre sua sessão a qualquer momento | RF | Alta | [x] |
+| RF011 | Expiração de Sessão | Encerrar automaticamente a sessão após 8 horas, exigindo novo login | RF | Média | [x] |
 
 ## 3. Módulo Gerenciamento de Voluntárias
 | ID   | Funcionalidade               | Descrição                                                                 | Tipo | Prioridade | Status |
 |:----:|------------------------------|---------------------------------------------------------------------------|:----:|:-----------:|:------:|
-| RF012 | Cadastro de Voluntária | Permitir que Coordenadora e Admins cadastrem novas voluntárias com nome completo, RA, CPF, RG, e-mail, nacionalidade, estado civil, profissão e endereço completo | RF | Alta | [ ] |
-| RF013 | Validação de CPF | Validar o CPF informado quanto ao formato e unicidade, não permitindo CPF duplicado | RF | Alta | [ ] |
-| RF014 | Validação de RA | Validar o RA informado quanto à unicidade, não permitindo RA duplicado | RF | Alta | [ ] |
+| RF012 | Cadastro de Voluntária | Permitir que Coordenadora e Admins cadastrem novas voluntárias com nome completo, RA, CPF, RG, e-mail, nacionalidade, estado civil, profissão e endereço completo | RF | Alta | [x] |
+| RF013 | Validação de CPF | Validar o CPF informado quanto ao formato e unicidade, não permitindo CPF duplicado | RF | Alta | [x] |
+~~| RF014 | Validação de RA | Validar o RA informado quanto à unicidade, não permitindo RA duplicado | RF | Alta | [ ] |~~
 | RF015 | Geração de Senha Padrão | Gerar automaticamente a senha padrão da voluntária ao concluir o cadastro | RF | Alta | [ ] |
 | RF016 | Edição de Voluntária | Permitir que Coordenadora e Admins editem os dados cadastrais de qualquer voluntária | RF | Alta | [ ] |
 | RF017 | Alteração de Status | Permitir alteração do status de uma voluntária entre: Ativa, Desligada e Excluída | RF | Alta | [ ] |
