@@ -3,7 +3,7 @@ Este documento lista todas as funcionalidades que o sistema deve possuir para at
 ## 1. Regras de negócio
 | ID   | Funcionalidade               | Descrição                                                                 |
 |:----:|------------------------------|---------------------------------------------------------------------------|
-| RN001 | Usuário de Acesso | O identificador de acesso (login) de toda voluntária é o seu RA |
+| RN001 | Usuário de Acesso | O identificador de acesso (login) de todo usuário é seu CPF |
 | RN002 | Composição da Senha Padrão | A senha padrão gerada no cadastro segue o padrão: primeiro nome + último nome, em letras minúsculas, sem espaços e sem acentos. Exemplo: "Ana Paula Ferreira" → senha: anaferreira | 
 | RN003 | Retenção de Dados ao Excluir | Voluntárias com status Excluída têm o acesso bloqueado imediatamente, mas seus dados permanecem no banco para fins de histórico e rastreabilidade | 
 | RN004 | Exclusividade da Coordenadora | Somente a Coordenadora pode criar, promover ou remover Admins | 
