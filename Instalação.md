@@ -1,6 +1,6 @@
 # Guia de Instalação no Linux e Execução
 link do vídeo com guia para instalação
-- [Link youtube tutorial de instalação](https://youtu.be/qleSpB91asA)
+- [Link youtube tutorial de instalação](https://www.youtube.com/watch?v=evStuCSj7BQ)
 ## Pré-requisitos
 
 Instale o Docker (ver.29.4) com o plugin Compose seguindo a documentação oficial para o seu sistema operacional:
